@@ -1,0 +1,19 @@
+# CV6: Computer Vision Lab Assignments
+
+**Name:** Naman Patel
+
+This repository was created for the assignments of our Elective 4 course, Computer Vision.
+
+## Practical 1: Grayscale Image Conversion and Analysis
+Converts images to grayscale and compares their intensity characteristics.
+
+**Includes:**
+- Grayscale conversion using OpenCV, a manual weighted formula and equal weights
+- Intensity histograms
+- Statistics: minimum, maximum, mean and standard deviation
+- Observations and answers to analytical questions
+
+**Images used:** `03_coffee.png`, `02_chelsea.png`, `01_moon.png` from the course image-data-set
+
+## Tools
+Python, OpenCV, NumPy, Pandas, Matplotlib, Google Colab
