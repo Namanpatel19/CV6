@@ -17,3 +17,12 @@ Converts images to grayscale and compares their intensity characteristics.
 
 ## Tools
 Python, OpenCV, NumPy, Pandas, Matplotlib, Google Colab
+
+## Practical 2: RGB Channel Extraction and Visualization
+Extracts RGB channels and detects green vegetation using colour segmentation.
+
+**Includes:**
+- Channel extraction, mean intensities and image reconstruction
+- RGB and HSV segmentation masks
+- Threshold experiments and comparison table
+- Observations and answers to analytical questions
