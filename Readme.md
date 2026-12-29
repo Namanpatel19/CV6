@@ -26,3 +26,16 @@ Extracts RGB channels and detects green vegetation using colour segmentation.
 - RGB and HSV segmentation masks
 - Threshold experiments and comparison table
 - Observations and answers to analytical questions
+
+
+## Practical 3: Image Negative and Binary Thresholding
+Separates text from background in images of a handwritten page.
+
+- Image negative
+- Fixed, Otsu and adaptive thresholding
+- Black and white pixel percentage comparison
+
+**Notebook:** `Practical3_NamanPatel.ipynb`
+
+## Tools
+Python, OpenCV, NumPy, Pandas, Matplotlib, Google Colab
