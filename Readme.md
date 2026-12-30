@@ -39,3 +39,13 @@ Separates text from background in images of a handwritten page.
 
 ## Tools
 Python, OpenCV, NumPy, Pandas, Matplotlib, Google Colab
+
+ 
+ ## Practical 4: Geometric Transformations
+Applies geometric transformations to images and compares interpolation methods.
+
+- Rotation, translation, scaling and flipping
+- Image dimension comparison
+- Nearest Neighbour, Bilinear and Bicubic interpolation
+
+**Notebook:** `practical4_NamanPatel.ipynb`
